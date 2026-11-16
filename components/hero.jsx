@@ -11,7 +11,7 @@ const Hero = () => {
         {/* Left column */}
         <div>
           <div style={{ display: "flex", gap: 8, alignItems: "center", marginBottom: 28, flexWrap: "wrap" }}>
-            <span className="badge"><span className="dot"></span> Serving SW Florida since 2014</span>
+            <span className="badge"><span className="dot"></span> Serving SW Florida since 2013</span>
             <span className="badge" style={{ background: "transparent" }}>
               <Stars n={5} size={12} /> 4.9 · 420+ reviews
             </span>

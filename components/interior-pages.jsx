@@ -91,19 +91,14 @@ const AboutPage = () => (
           background: "radial-gradient(ellipse 900px 600px at 80% 10%, var(--orange-soft), transparent 60%)",
         }} />
         <div className="container-wide" style={{ position: "relative" }}>
-          <div style={{ display: "flex", gap: 8, alignItems: "center", marginBottom: 24 }}>
-            <a href="/" style={{ fontSize: 13, color: "var(--ink-3)" }}>Home</a>
-            <span style={{ color: "var(--ink-4)" }}>/</span>
-            <span style={{ fontSize: 13, color: "var(--ink-2)" }}>About</span>
-          </div>
           <div className="eyebrow" style={{ marginBottom: 16 }}>// About</div>
           <h1 style={{ maxWidth: 920, marginBottom: 24 }}>
-            A family-run water company<br/>
-            <span style={{ fontStyle: "italic", color: "var(--orange)" }}>built for Florida homes.</span>
+            More than our business&mdash;<br/>
+            <span style={{ fontStyle: "italic", color: "var(--orange)" }}>water is our passion.</span>
           </h1>
           <p style={{ fontSize: 19, color: "var(--ink-2)", maxWidth: 660, lineHeight: 1.5 }}>
-            D&apos;Orange Services started in 2014 in a garage off Pine Ridge Road. A decade later, we&apos;re
-            still family-owned, still based in Naples, and still doing every install ourselves.
+            Founded by Danny Gonzalez and Fernanda Ospina, D&apos;Orange Services has been serving
+            Southwest Florida families since 2013.
           </p>
         </div>
       </section>
@@ -117,21 +112,37 @@ const AboutPage = () => (
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 28, fontSize: 17, color: "var(--ink-2)", maxWidth: 680, lineHeight: 1.55 }}>
               <p>
-                Naples water is a paradox — clean, regulated, and tested constantly, but
-                also some of the hardest, most chlorine-heavy water in the country. Most homeowners
-                here notice it in their dishes, their pipes, and their skin before they ever notice it
-                in their glass.
+                For over 23 years, I have worked on the front lines of the water purification industry,
+                representing the most advanced filtration systems on the market. In two decades in this
+                industry, I&apos;ve seen it all. I know what is mostly marketing hype, and I know what
+                genuinely performs. The technology we represent is truly unique. It isn&apos;t like the
+                ordinary filters on the market&mdash;it actually works.
               </p>
               <p>
-                Our founder started D&apos;Orange after his own family installed a system that didn&apos;t
-                fit their water. The company that sold it didn&apos;t test first — they sold the same system
-                to everyone. The result was a $4,000 unit that solved 30% of the problem.
+                After spending years seeing firsthand how this technology changes lives, I knew I had to
+                take my commitment a step further. Bringing together my decades of field experience with
+                the deep knowledge and vision of my wife, Fernanda, we became independent distributors and
+                founded D&apos;Orange Services.
               </p>
               <p>
-                The principle from day one has been simple: <strong>test before you sell, install once,
-                stand behind it for life.</strong> Every D&apos;Orange tech is certified by the Water Quality
-                Association, and every customer gets the cell number of the tech who installed their system.
+                We don&apos;t just love this system for what it does&mdash;we love it for what it gives back
+                to people. There is nothing quite like helping a family transform their daily health, or
+                seeing the look on their faces the very first time they taste real, pure, clean water right
+                from their own tap.
               </p>
+              <p>
+                <strong>Our purpose is simple: to help you and your family live a healthier, longer life,
+                starting with the most essential element on earth&mdash;water.</strong>
+              </p>
+              <p>This is more than our business. It&apos;s our passion.</p>
+              <div style={{ paddingTop: 20, borderTop: "1px solid var(--rule)" }}>
+                <div style={{ fontFamily: "var(--f-display)", fontSize: 22, color: "var(--ink)" }}>
+                  Fernanda Ospina &amp; Danny Gonzalez
+                </div>
+                <div style={{ fontSize: 14, color: "var(--ink-3)", marginTop: 6 }}>
+                  Founders, D&apos;Orange Services | Independent Distributors
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -141,12 +152,12 @@ const AboutPage = () => (
         <div className="container-wide">
           <div style={{ marginBottom: 48 }}>
             <div className="eyebrow" style={{ marginBottom: 16 }}>// By the numbers</div>
-            <h2>A decade on the gulf coast.</h2>
+            <h2>Over a decade on the gulf coast.</h2>
           </div>
           <div className="grid-4col">
             {[
               { n: "3,800+", l: "homes treated" },
-              { n: "2014", l: "founded in Naples" },
+              { n: "2013", l: "founded in Naples" },
               { n: "4.9★", l: "Google rating" },
               { n: "12", l: "certified techs" },
             ].map(s => (

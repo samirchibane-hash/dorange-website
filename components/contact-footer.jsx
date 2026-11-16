@@ -222,7 +222,7 @@ const Footer = () => {
               <img src="assets/logo.png" alt="D'Orange Services" style={{ height: 46, width: "auto", display: "block" }} />
             </div>
             <p style={{ fontSize: 14, opacity: .7, maxWidth: 320, marginBottom: 24 }}>
-              Family-owned water treatment for Southwest Florida homes. Naples, FL · Since 2014.
+              Family-owned water treatment for Southwest Florida homes. Naples, FL · Since 2013.
             </p>
             <div style={{ display: "flex", gap: 8 }}>
               {SOCIAL_LINKS.map(s => (
